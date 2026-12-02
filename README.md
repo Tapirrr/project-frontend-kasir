@@ -1,6 +1,6 @@
 # Frontend Aplikasi Kasir 
 
-Aplikasi Mobie Kasir & Manajemen Usaha UMKM modern yang terhubung langsung ke backend cloud:
+Aplikasi Mobile Kasir & Manajemen Usaha UMKM modern yang terhubung langsung ke backend cloud:
 **URL Server API**: `https://project-backend-kasir.vercel.app`
 
 ## Seluruh Fitur Backend 
