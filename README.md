@@ -1,21 +1,12 @@
-# Frontend Aplikasi Kasir POS UMKM
+# Frontend Aplikasi Kasir 
 
-Aplikasi Mobile Kasir & Manajemen Usaha UMKM modern dengan tema **Solid Cyan (tanpa gradient)** yang terhubung langsung ke backend cloud:
-👉 **URL Server API**: `https://project-backend-kasir.vercel.app`
+Aplikasi Mobie Kasir & Manajemen Usaha UMKM modern yang terhubung langsung ke backend cloud:
+**URL Server API**: `https://project-backend-kasir.vercel.app`
 
----
-
-## 🎨 Tema & Tampilan
-- **Warna Utama**: Solid Cyan (`#00ACC1` / `#00838F` / `#E0F7FA`), bersih dan minimalis.
-- **Tanpa Gradient**: Seluruh header, tombol, dan kartu menggunakan warna solid modern yang rapi.
-- **Responsif & Multi-Platform**: Mendukung Android, iOS, Windows Desktop, dan Web Chrome.
-
----
-
-## ⚡ Seluruh Fitur Backend yang Terintegrasi
+## Seluruh Fitur Backend 
 
 1. **Autentikasi & Profil Pengguna (`/api/login`, `/api/logout`, `/api/me`)**
-   - Login dengan Username / Email & Password (tersedia tombol cepat Demo Login Admin & Kasir).
+   - Login dengan Username / Email & Password.
    - Register akun staf / pegawai kasir baru.
    - Pengecekan profil pengguna dan role secara real-time.
 
@@ -28,9 +19,9 @@ Aplikasi Mobile Kasir & Manajemen Usaha UMKM modern dengan tema **Solid Cyan (ta
    - Hapus / Nonaktifkan pegawai dengan konfirmasi dialog pengguna.
 
 3. **Katalog & Manajemen Produk (`/api/products`)**
-   - Menampilkan daftar produk dengan filter kategori, sortir (nama, harga termurah/termahal, stok terendah/terbanyak), dan live search.
+   - Menampilkan daftar produk dengan filter kategori.
    - Detail produk lengkap (gambar resolusi penuh, SKU, kategori, harga jual, stok, deskripsi).
-   - Khusus Admin: Menampilkan Harga Modal HPP & persentase margin keuntungan (+%).
+   - Khusus Admin: Menampilkan Harga Modal HPP & persentase margin keuntungan.
    - Tambah produk baru dengan upload foto via Galeri / Kamera langsung ke Cloudinary.
    - Edit produk & ganti foto produk yang tersimpan di Cloudinary.
    - Hapus produk dengan konfirmasi pengguna (`ConfirmDialog`).
@@ -45,7 +36,7 @@ Aplikasi Mobile Kasir & Manajemen Usaha UMKM modern dengan tema **Solid Cyan (ta
 
 5. **Manajemen Shift Kasir & Uang Kas Laci (`/api/shifts`)**
    - Buka shift kasir baru dengan input modal uang kas awal (`/api/shifts/open`).
-   - Pantau ringkasan shift kasir aktif real-time: modal awal, total penjualan tunai (cash), non-tunai (QRIS/Debit), estimasi uang kas yang harus ada di laci, dan total transaksi (`/api/shifts/current`).
+   - Pantau ringkasan shift kasir aktif real-time (`/api/shifts/current`).
    - Tutup shift kasir dengan input uang fisik kas aktual di laci dan kalkulasi selisih kas otomatis (`/api/shifts/close`).
    - Riwayat shift kasir sebelumnya beserta status OPEN/CLOSED (`/api/shifts`).
 
@@ -62,26 +53,3 @@ Aplikasi Mobile Kasir & Manajemen Usaha UMKM modern dengan tema **Solid Cyan (ta
    - Dialog konfirmasi (`ConfirmDialog`) pada setiap aksi penting (Hapus produk, Hapus kategori, Hapus pegawai, Tutup shift, Keluar akun).
    - Floating SnackBar interaktif: Berhasil (Hijau), Gagal/Error dari server (Merah), Peringatan (Kuning), Informasi (Cyan).
 
----
-
-## 🚀 Cara Menjalankan
-
-1. Masuk ke folder frontend:
-   ```powershell
-   cd D:\XI_TUGAS\project_ats_kasir\frontend
-   ```
-2. Jalankan aplikasi:
-   - **Chrome Web**: `flutter run -d chrome`
-   - **Windows**: `flutter run -d windows`
-   - **Android Emulator**: `flutter run -d emulator`
-   - **HP Android Fisik**: `flutter run`
-
-Aplikasi secara default langsung terhubung ke Vercel Cloud Server:
-`https://project-backend-kasir.vercel.app`
-*(Dapat juga diubah sewaktu-waktu melalui tombol ikon server di pojok kanan atas layar login/profil)*.
-
----
-
-## 🔑 Akun Demo Pengujian
-- **Admin**: `admin` | Password: `admin123`
-- **Kasir**: `kasir1` | Password: `kasir123`
